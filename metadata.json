@@ -1,0 +1,5 @@
+{
+  "name": "Financial Signal Platform",
+  "description": "A web platform for delivering real-time financial trading signals for Forex and Crypto markets, featuring AI-powered market analysis, news, and a comprehensive user dashboard.",
+  "requestFramePermissions": []
+}
